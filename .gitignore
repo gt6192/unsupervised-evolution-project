@@ -1,0 +1,19 @@
+# Local Python environment and build outputs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local simulator state and generated artifacts
+data/
+logs/
+Reports/
+*.db
+*.db-shm
+*.db-wal
+
+# Local operating-system/editor files
+.DS_Store
+.vscode/
+ChatGPT Image*.png
+*.command
